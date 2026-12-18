@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contador de días</string>
+
+    <string name="day_singular">día</string>
+    <string name="day_plural">días</string>
+
+    <string name="widget_description">Contador sobrio de días con botón de reinicio.</string>
+
+    <string name="reset_title">¿Reiniciar contador?</string>
+    <string name="reset_message">El contador está en %1$d. Volverá a 0.</string>
+    <string name="reset_confirm">Reiniciar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="reset_content_desc">Reiniciar contador</string>
+
+    <string name="btn_reset">Reiniciar contador</string>
+    <string name="btn_change_date">Cambiar fecha de inicio</string>
+    <string name="btn_add_widget">Añadir widget al inicio</string>
+
+    <string name="info_format">Desde el %1$s\nFuente %2$d de %3$d · %4$s\nPróximo cambio de fuente: día %5$d</string>
+
+    <string name="lock_switch">Mostrar en pantalla de bloqueo</string>
+    <string name="lock_hint">Android no permite widgets en la pantalla de bloqueo, así que se muestra como una notificación fija bajo el reloj.</string>
+    <string name="notifications_denied">Sin permiso de notificaciones no se puede mostrar en la pantalla de bloqueo.</string>
+    <string name="pin_unsupported">Tu launcher no permite añadirlo desde aquí. Mantén pulsada la pantalla de inicio, entra en Widgets y busca «Contador de días».</string>
+
+    <string name="channel_name">Contador en pantalla de bloqueo</string>
+    <string name="channel_description">Muestra los días del contador en la pantalla de bloqueo.</string>
+</resources>

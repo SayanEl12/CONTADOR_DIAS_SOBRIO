@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tv_0"
+            style="@style/NotifNumber"
+            android:fontFamily="sans-serif-thin" />
+
+        <TextView
+            android:id="@+id/tv_1"
+            style="@style/NotifNumber"
+            android:fontFamily="sans-serif-light" />
+
+        <TextView
+            android:id="@+id/tv_2"
+            style="@style/NotifNumber"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:id="@+id/tv_3"
+            style="@style/NotifNumber"
+            android:fontFamily="sans-serif-medium" />
+
+        <TextView
+            android:id="@+id/tv_4"
+            style="@style/NotifNumber"
+            android:fontFamily="sans-serif-condensed" />
+
+        <TextView
+            android:id="@+id/tv_5"
+            style="@style/NotifNumber"
+            android:fontFamily="serif" />
+
+        <TextView
+            android:id="@+id/tv_6"
+            style="@style/NotifNumber"
+            android:fontFamily="serif-monospace" />
+
+        <TextView
+            android:id="@+id/tv_7"
+            style="@style/NotifNumber"
+            android:fontFamily="monospace" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tv_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:fontFamily="sans-serif"
+        android:letterSpacing="0.15"
+        android:maxLines="1"
+        android:textColor="?android:attr/textColorSecondary"
+        android:textSize="14sp" />
+</LinearLayout>
